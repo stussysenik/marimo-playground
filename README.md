@@ -1,6 +1,12 @@
-# Marimo app
+<div align="center">
 
-- having fun with Marimo as a potential alternative to Jupyter notebooks
+# Marimo Playground
 
-command:
-`marimo new`# marimo-playground
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+
+</div>
+
+---
+
+A Python learning playground with experiments and exercises.
